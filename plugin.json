@@ -1,0 +1,17 @@
+{
+  "name": "pstack",
+  "displayName": "pstack (Full Engineering Framework)",
+  "version": "0.15.51",
+  "description": "Full engineering execution framework powered by poteto's pstack (22 playbooks, 24 engineering principles, adversarial review, verification, and unslop) plus the Antigravity-native full-engineering-framework orchestrator skill.",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "Lauren Tan (poteto)"
+  },
+  "homepage": "https://github.com/cursor/plugins/tree/main/pstack",
+  "repository": "https://github.com/cursor/plugins",
+  "suggestedPrompts": [
+    "用完整框架启动这个新项目或复杂功能",
+    "用 pstack 的 bug-fix / investigation 剧本定位并根治这个问题",
+    "用 interrogate / arena 对当前架构设计做对抗审查和方案比武"
+  ]
+}
